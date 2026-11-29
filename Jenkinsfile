@@ -1,11 +1,26 @@
 pipeline {
     agent any
 
+    environment {
+        APP_NAME = 'my-app'
+    }
+
     stages {
-        stage('Helllo') {
+        stage('Build') {
             steps {
-                echo 'nee version ............................'
+                echo "Building ${APP_NAME}"
+                bat 'dir'
             }
         }
+        stage('Test') {
+            steps {
+                echo 'Running tests...'
+            }
+        }
+    }
+
+    post {
+        success { echo 'All good ✅' }
+        failure { echo 'Something failed ❌' }
     }
 }
