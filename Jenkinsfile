@@ -2,9 +2,9 @@ pipeline {
     agent any
 
     stages {
-        stage('Hello') {
+        stage('Helllo') {
             steps {
-                echo 'Running from Jenkinsfile in Git!'
+                echo 'nee version ............................'
             }
         }
     }
