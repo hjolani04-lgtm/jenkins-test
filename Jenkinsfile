@@ -8,7 +8,7 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                echo "Building ${APP_NAME}"
+                echo "Builززززززززززززززززding ${APP_NAME}"
                 bat 'dir'
             }
         }
